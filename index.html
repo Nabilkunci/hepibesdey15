@@ -1,0 +1,1023 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <!-- SEO Basic -->
+      <title>Happy Birthday - Anandhita Ailsa Rafidah</title>
+      <meta name="description" content="Ucapan ulang tahun spesial untuk orang tersayang,Anandhita Ailsa Rafidah.">
+      <meta name="keywords" content="happy birthday, ucapan ulang tahun, special gift, cinta, doa ulang tahun">
+      <meta name="author" content="Nabil Vennu Pangestu">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+        * {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .particle {
+            position: absolute;
+            background: radial-gradient(circle, rgba(29, 185, 84, 0.3) 0%, rgba(29, 185, 84, 0.1) 50%, transparent 100%);
+            border-radius: 50%;
+            pointer-events: none;
+            animation: float 8s ease-in-out infinite;
+            filter: blur(1px);
+        }
+
+        @keyframes float {
+            0%, 100% { 
+                transform: translateY(0px) rotate(0deg) scale(0.8); 
+                opacity: 0.2; 
+            }
+            25% { 
+                transform: translateY(-30px) rotate(90deg) scale(1.2); 
+                opacity: 0.4; 
+            }
+            50% { 
+                transform: translateY(-60px) rotate(180deg) scale(1); 
+                opacity: 0.6; 
+            }
+            75% { 
+                transform: translateY(-30px) rotate(270deg) scale(1.1); 
+                opacity: 0.3; 
+            }
+        }
+
+        .love-animation {
+            position: fixed;
+            color: #1DB954;
+            font-size: 20px;
+            pointer-events: none;
+            animation: loveFloat 4s ease-out forwards;
+            z-index: 1000;
+            filter: drop-shadow(0 0 10px #1DB954);
+        }
+
+        .glow-green {
+            box-shadow: 
+                0 0 20px rgba(29, 185, 84, 0.4),
+                0 0 40px rgba(29, 185, 84, 0.2),
+                0 0 60px rgba(29, 185, 84, 0.1);
+        }
+
+        .pulse-glow {
+            animation: pulseGlow 2s ease-in-out infinite alternate;
+        }
+
+        @keyframes pulseGlow {
+            from { 
+                box-shadow: 
+                    0 0 20px rgba(29, 185, 84, 0.3),
+                    0 0 40px rgba(29, 185, 84, 0.2),
+                    0 0 60px rgba(29, 185, 84, 0.1);
+                transform: scale(1);
+            }
+            to { 
+                box-shadow: 
+                    0 0 30px rgba(29, 185, 84, 0.5),
+                    0 0 60px rgba(29, 185, 84, 0.3),
+                    0 0 90px rgba(29, 185, 84, 0.2);
+                transform: scale(1.05);
+            }
+        }
+
+        .spotify-blur {
+            backdrop-filter: blur(20px) saturate(180%);
+            -webkit-backdrop-filter: blur(20px) saturate(180%);
+        }
+
+        .text-glow {
+            text-shadow: 
+                0 0 10px rgba(29, 185, 84, 0.5),
+                0 0 20px rgba(29, 185, 84, 0.3),
+                0 0 30px rgba(29, 185, 84, 0.1);
+        }
+
+        .vinyl-spin {
+            animation: vinylSpin 3s linear infinite;
+        }
+
+        @keyframes vinylSpin {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        .wave-effect {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .wave-effect::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(29, 185, 84, 0.2), transparent);
+            animation: wave 2s infinite;
+        }
+
+        @keyframes wave {
+            0% { left: -100%; }
+            100% { left: 100%; }
+        }
+
+        @keyframes loveFloat {
+            0% { transform: translateY(0) scale(0); opacity: 0; }
+            20% { transform: translateY(-20px) scale(1); opacity: 1; }
+            100% { transform: translateY(-200px) scale(0.5); opacity: 0; }
+        }
+
+        .album-cover {
+            transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            position: relative;
+            overflow: hidden;
+            border-radius: 12px;
+            background: linear-gradient(135deg, #282828 0%, #181818 100%);
+            border: 1px solid rgba(255,255,255,0.1);
+            box-shadow: 
+                0 4px 15px rgba(0,0,0,0.2),
+                0 1px 6px rgba(0,0,0,0.1);
+        }
+
+        .album-cover::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, rgba(29, 185, 84, 0.1) 0%, transparent 50%);
+            opacity: 0;
+            transition: opacity 0.4s ease;
+        }
+
+        .album-cover:hover {
+            transform: scale(1.08) rotateY(5deg);
+            box-shadow: 
+                0 25px 50px rgba(0,0,0,0.6),
+                0 0 30px rgba(29, 185, 84, 0.2),
+                0 0 60px rgba(29, 185, 84, 0.1);
+            background: linear-gradient(135deg, #333333 0%, #1a1a1a 100%);
+        }
+
+        .album-cover:hover::after {
+            opacity: 1;
+        }
+
+        .album-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0,0,0,0.6);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .album-cover:hover .album-overlay {
+            opacity: 1;
+        }
+
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeInUp 0.8s ease forwards;
+        }
+
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .play-icon, .heart-icon, .info-icon {
+            width: 24px;
+            height: 24px;
+            fill: currentColor;
+        }
+
+        .page-content {
+            display: none;
+        }
+
+        .page-content.active {
+            display: block;
+        }
+
+        .audio-player {
+            background: linear-gradient(135deg, #282828 0%, #181818 100%);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 16px;
+            padding: 20px;
+            margin: 12px 0;
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .audio-player::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(29, 185, 84, 0.1), transparent);
+            transition: left 0.6s ease;
+        }
+
+        .audio-player:hover {
+            background: linear-gradient(135deg, #333333 0%, #1a1a1a 100%);
+            transform: translateY(-4px) scale(1.02);
+            box-shadow: 
+                0 12px 35px rgba(0,0,0,0.4),
+                0 0 20px rgba(29, 185, 84, 0.1);
+            border-color: rgba(29, 185, 84, 0.3);
+        }
+
+        .audio-player:hover::before {
+            left: 100%;
+        }
+
+        .progress-bar {
+            flex: 1;
+            height: 4px;
+            background: rgba(255,255,255,0.2);
+            border-radius: 2px;
+            position: relative;
+            cursor: pointer;
+        }
+
+        .progress-fill {
+            height: 100%;
+            background: #1DB954;
+            border-radius: 2px;
+            width: 0%;
+            transition: width 0.1s ease;
+        }
+    </style>
+</head>
+<body class="bg-[#191414] text-white min-h-screen">
+    <!-- Particles Background -->
+    <div id="particles-container" class="fixed inset-0 overflow-hidden pointer-events-none"></div>
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 bg-[#191414] bg-opacity-90 spotify-blur z-50 px-6 py-4 border-b border-gray-800 shadow-lg">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="text-2xl font-bold text-[#1DB954] flex items-center gap-2">
+                <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                </svg>
+                Anandhita Ailsa R
+            </div>
+            <div class="flex gap-6">
+                <button onclick="showPage('home')" class="text-[#B3B3B3] hover:text-white transition-all duration-300 px-4 py-2 rounded-full hover:bg-gray-800">Home</button>
+                <button class="text-[#B3B3B3] hover:text-white transition-all duration-300 px-4 py-2 rounded-full hover:bg-gray-800">About</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Page -->
+    <div id="home-page" class="page-content active pt-24 px-6">
+        <div class="max-w-7xl mx-auto">
+            <!-- Header -->
+            <div class="text-center mb-12 fade-in">
+                <h1 class="text-5xl md:text-7xl font-bold mb-4 text-glow">Happy Birthday</h1>
+                <p class="text-xl text-[#B3B3B3] mb-8">HTML SURPISE UNTUK <b>KAMU</b></p>
+                <div class="w-32 h-1 bg-gradient-to-r from-transparent via-[#1DB954] to-transparent mx-auto rounded-full pulse-glow"></div>
+            </div>
+
+            <!-- Album Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+                <!-- Album Foto -->
+                <div class="album-cover aspect-square cursor-pointer wave-effect" onclick="showPage('photos')">
+                    <div class="h-full flex items-center justify-center">
+                        <div class="text-center">
+                            <svg class="w-16 h-16 mx-auto mb-4 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M21 19V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2zM8.5 13.5l2.5 3.01L14.5 12l4.5 6H5l3.5-4.5z"/>
+                            </svg>
+                            <h3 class="text-lg font-semibold">Album Foto</h3>
+                            <p class="text-sm text-[#B3B3B3]">Fotoo kamuuuu niii</p>
+                        </div>
+                    </div>
+                    <div class="album-overlay">
+                        <div class="flex gap-4">
+                            <svg class="play-icon text-white" viewBox="0 0 24 24">
+                                <path d="M8 5v14l11-7z"/>
+                            </svg>
+                            <svg class="heart-icon text-[#1DB954]" viewBox="0 0 24 24">
+                                <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Lagu & Voice Note -->
+                <div class="album-cover aspect-square cursor-pointer wave-effect" onclick="showPage('music')">
+                    <div class="h-full flex items-center justify-center">
+                        <div class="text-center">
+                            <svg class="w-16 h-16 mx-auto mb-4 text-white vinyl-spin" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z"/>
+                            </svg>
+                            <h3 class="text-lg font-semibold">Lagu Favorite</h3>
+                            <p class="text-sm text-[#B3B3B3]">Playlist Milikkitaaa</p>
+                        </div>
+                    </div>
+                    <div class="album-overlay">
+                        <div class="flex gap-4">
+                            <svg class="play-icon text-white" viewBox="0 0 24 24">
+                                <path d="M8 5v14l11-7z"/>
+                            </svg>
+                            <svg class="heart-icon text-[#1DB954]" viewBox="0 0 24 24">
+                                <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video Kenangan -->
+                <div class="album-cover aspect-square cursor-pointer wave-effect" onclick="showPage('videos')">
+                    <div class="h-full flex items-center justify-center">
+                        <div class="text-center">
+                            <svg class="w-16 h-16 mx-auto mb-4 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M17 10.5V7c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1v10c0 .55.45 1 1 1h12c.55 0 1-.45 1-1v-3.5l4 4v-11l-4 4z"/>
+                            </svg>
+                            <h3 class="text-lg font-semibold">Video Surpise</h3>
+                            <p class="text-sm text-[#B3B3B3]">Selamat Menyaksikannn</p>
+                        </div>
+                    </div>
+                    <div class="album-overlay">
+                        <div class="flex gap-4">
+                            <svg class="play-icon text-white" viewBox="0 0 24 24">
+                                <path d="M8 5v14l11-7z"/>
+                            </svg>
+                            <svg class="heart-icon text-[#1DB954]" viewBox="0 0 24 24">
+                                <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Surat Digital -->
+                <div class="album-cover aspect-square cursor-pointer wave-effect" onclick="showPage('letter')">
+                    <div class="h-full flex items-center justify-center">
+                        <div class="text-center">
+                            <svg class="w-16 h-16 mx-auto mb-4 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+                            </svg>
+                            <h3 class="text-lg font-semibold">Surat Digital</h3>
+                            <p class="text-sm text-[#B3B3B3]">Pesan & Ucapan</p>
+                        </div>
+                    </div>
+                    <div class="album-overlay">
+                        <div class="flex gap-4">
+                            <svg class="play-icon text-white" viewBox="0 0 24 24">
+                                <path d="M8 5v14l11-7z"/>
+                            </svg>
+                            <svg class="heart-icon text-[#1DB954]" viewBox="0 0 24 24">
+                                <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Photos Page -->
+    <div id="photos-page" class="page-content pt-24 px-6">
+      <div class="max-w-6xl mx-auto">
+        <div class="flex items-center mb-8">
+          <button onclick="showPage('home')" class="mr-4 text-[#B3B3B3] hover:text-white">
+            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/>
+            </svg>
+          </button>
+          <h1 class="text-4xl font-bold">Album Foto</h1>
+        </div>
+
+        <!-- Grid Foto -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div onclick="openModal('images/img1.jpg')" class="bg-gradient-to-br from-gray-800 to-gray-900 aspect-square rounded-lg overflow-hidden cursor-pointer hover:scale-105 hover:shadow-2xl transition-all">
+            <img src="images/img1.jpg" alt="Foto 1" class="w-full h-full object-cover">
+          </div>
+          <div onclick="openModal('images/img2.jpg')" class="bg-gradient-to-br from-gray-800 to-gray-900 aspect-square rounded-lg overflow-hidden cursor-pointer hover:scale-105 hover:shadow-2xl transition-all">
+            <img src="images/img2.jpg" alt="Foto 2" class="w-full h-full object-cover">
+          </div>
+          <div onclick="openModal('images/img3.jpg')" class="bg-gradient-to-br from-gray-800 to-gray-900 aspect-square rounded-lg overflow-hidden cursor-pointer hover:scale-105 hover:shadow-2xl transition-all">
+            <img src="images/img3.jpg" alt="Foto 3" class="w-full h-full object-cover">
+          </div>
+          <div onclick="openModal('images/img4.jpg')" class="bg-gradient-to-br from-gray-800 to-gray-900 aspect-square rounded-lg overflow-hidden cursor-pointer hover:scale-105 hover:shadow-2xl transition-all">
+            <img src="images/img4.jpg" alt="Foto 4" class="w-full h-full object-cover">
+          </div>
+          <div onclick="openModal('images/img5.jpg')" class="bg-gradient-to-br from-gray-800 to-gray-900 aspect-square rounded-lg overflow-hidden cursor-pointer hover:scale-105 hover:shadow-2xl transition-all">
+            <img src="images/img5.jpg" alt="Foto 5" class="w-full h-full object-cover">
+          </div>
+          <div onclick="openModal('images/img6.jpg')" class="bg-gradient-to-br from-gray-800 to-gray-900 aspect-square rounded-lg overflow-hidden cursor-pointer hover:scale-105 hover:shadow-2xl transition-all">
+            <img src="images/img6.jpg" alt="Foto 6" class="w-full h-full object-cover">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Popup Modal Foto -->
+    <div id="photo-modal" class="fixed inset-0 bg-black bg-opacity-80 flex items-center justify-center hidden z-50">
+      <span onclick="closeModal()" class="absolute top-6 right-6 text-white text-4xl cursor-pointer">&times;</span>
+      <img id="modal-img" src="" alt="Foto Besar" class="max-h-[90%] max-w-[90%] rounded-lg shadow-2xl">
+    </div>
+
+    <script>
+      function openModal(src) {
+        document.getElementById("photo-modal").classList.remove("hidden");
+        document.getElementById("modal-img").src = src;
+      }
+
+      function closeModal() {
+        document.getElementById("photo-modal").classList.add("hidden");
+        document.getElementById("modal-img").src = "";
+      }
+    </script>
+
+
+    <!-- Music Page -->
+    <div id="music-page" class="page-content pt-24 px-6">
+        <div class="max-w-4xl mx-auto">
+            <div class="flex items-center mb-8">
+                <button onclick="showPage('home')" class="mr-4 text-[#B3B3B3] hover:text-white">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/>
+                    </svg>
+                </button>
+                <h1 class="text-4xl font-bold">Playlist Favorite</h1>
+            </div>
+
+            <div class="space-y-4">
+                <div class="audio-player">
+                    <button class="text-[#1DB954] hover:text-white transition-colors" onclick="togglePlay(this, 245)">
+                        <svg class="play-icon" viewBox="0 0 24 24">
+                            <path d="M8 5v14l11-7z"/>
+                        </svg>
+                    </button>
+                    <div class="flex-1">
+                        <h3 class="font-semibold">Aku Milikmu</h3>
+                        <p class="text-sm text-[#B3B3B3]">Dewa 19</p>
+                    </div>
+                    <div class="progress-bar" onclick="seekAudio(event, this)">
+                        <div class="progress-fill"></div>
+                    </div>
+                    <span class="text-sm text-[#B3B3B3]">5:32</span>
+                    <button class="text-[#B3B3B3] hover:text-[#1DB954] transition-colors" onclick="toggleHeart(this)">
+                        <svg class="heart-icon" viewBox="0 0 24 24">
+                            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                        </svg>
+                    </button>
+                </div>
+
+                <div class="audio-player">
+                    <button class="text-[#1DB954] hover:text-white transition-colors" onclick="togglePlay(this, 280)">
+                        <svg class="play-icon" viewBox="0 0 24 24">
+                            <path d="M8 5v14l11-7z"/>
+                        </svg>
+                    </button>
+                    <div class="flex-1">
+                        <h3 class="font-semibold">Monokrom</h3>
+                        <p class="text-sm text-[#B3B3B3]">Tulus</p>
+                    </div>
+                    <div class="progress-bar" onclick="seekAudio(event, this)">
+                        <div class="progress-fill"></div>
+                    </div>
+                    <span class="text-sm text-[#B3B3B3]">3:34</span>
+                    <button class="text-[#B3B3B3] hover:text-[#1DB954] transition-colors" onclick="toggleHeart(this)">
+                        <svg class="heart-icon" viewBox="0 0 24 24">
+                            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                        </svg>
+                    </button>
+                </div>
+
+                <div class="audio-player">
+                    <button class="text-[#1DB954] hover:text-white transition-colors" onclick="togglePlay(this, 218)">
+                        <svg class="play-icon" viewBox="0 0 24 24">
+                            <path d="M8 5v14l11-7z"/>
+                        </svg>
+                    </button>
+                    <div class="flex-1">
+                        <h3 class="font-semibold">18</h3>
+                        <p class="text-sm text-[#B3B3B3]">One Direction</p>
+                    </div>
+                    <div class="progress-bar" onclick="seekAudio(event, this)">
+                        <div class="progress-fill"></div>
+                    </div>
+                    <span class="text-sm text-[#B3B3B3]">4:08</span>
+                    <button class="text-[#B3B3B3] hover:text-[#1DB954] transition-colors" onclick="toggleHeart(this)">
+                        <svg class="heart-icon" viewBox="0 0 24 24">
+                            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                        </svg>
+                    </button>
+                </div>
+
+                <div class="audio-player">
+                    <button class="text-[#1DB954] hover:text-white transition-colors" onclick="togglePlay(this, 265)">
+                        <svg class="play-icon" viewBox="0 0 24 24">
+                            <path d="M8 5v14l11-7z"/>
+                        </svg>
+                    </button>
+                    <div class="flex-1">
+                        <h3 class="font-semibold">Sempurna</h3>
+                        <p class="text-sm text-[#B3B3B3]">Andra and The Backbone</p>
+                    </div>
+                    <div class="progress-bar" onclick="seekAudio(event, this)">
+                        <div class="progress-fill"></div>
+                    </div>
+                    <span class="text-sm text-[#B3B3B3]">4:22</span>
+                    <button class="text-[#B3B3B3] hover:text-[#1DB954] transition-colors" onclick="toggleHeart(this)">
+                        <svg class="heart-icon" viewBox="0 0 24 24">
+                            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Videos Page -->
+    <div id="videos-page" class="page-content pt-24 px-6">
+        <div class="max-w-4xl mx-auto">
+            <div class="flex items-center mb-8">
+                <button onclick="showPage('home')" class="mr-4 text-[#B3B3B3] hover:text-white">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/>
+                    </svg>
+                </button>
+                <h1 class="text-4xl font-bold">Video Special For Ailsa</h1>
+            </div>
+
+            <!-- Video Utama -->
+            <div class="rounded-lg mb-6 border border-gray-800 overflow-hidden max-w-xl mx-auto">
+                <video id="mainVideo" controls class="w-full h-auto">
+                    <source src="video/vid1.mp4" type="video/mp4">
+                    Browser kamu tidak mendukung video.
+                </video>
+            </div>
+
+             <!-- Playlist / Thumbnail Video -->
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                  <div onclick="changeVideo('video/vid2.mp4')" 
+                       class="aspect-video rounded-lg overflow-hidden border border-gray-700 hover:border-gray-600 hover:shadow-xl cursor-pointer">
+                    <video class="w-full h-full object-cover" muted>
+                      <source src="video/vid2.mp4" type="video/mp4">
+                    </video>
+                  </div>
+
+                  <div onclick="changeVideo('video/vid3.mp4')" 
+                       class="aspect-video rounded-lg overflow-hidden border border-gray-700 hover:border-gray-600 hover:shadow-xl cursor-pointer">
+                    <video class="w-full h-full object-cover" muted>
+                      <source src="video/vid3.mp4" type="video/mp4">
+                    </video>
+                  </div>
+
+                  <div onclick="changeVideo('video/vid4.mp4')" 
+                       class="aspect-video rounded-lg overflow-hidden border border-gray-700 hover:border-gray-600 hover:shadow-xl cursor-pointer">
+                    <video class="w-full h-full object-cover" muted>
+                      <source src="video/vid4.mp4" type="video/mp4">
+                    </video>
+                  </div>
+
+                  <div onclick="changeVideo('video/vid5.mp4')" 
+                       class="aspect-video rounded-lg overflow-hidden border border-gray-700 hover:border-gray-600 hover:shadow-xl cursor-pointer">
+                    <video class="w-full h-full object-cover" muted>
+                      <source src="video/vid5.mp4" type="video/mp4">
+                    </video>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Letter Page -->
+            <div id="letter-page" class="page-content pt-24 px-6">
+              <div class="max-w-3xl mx-auto">
+                <div class="flex items-center mb-8">
+                  <button onclick="showPage('home')" class="mr-4 text-[#B3B3B3] hover:text-white">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                      <path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/>
+                    </svg>
+                  </button>
+                  <h1 class="text-4xl font-bold">Surat Digital</h1>
+                </div>
+
+                <div class="bg-gradient-to-br from-gray-800 to-gray-900 rounded-xl p-8 md:p-12 border border-gray-700 shadow-2xl">
+                  <div class="text-center mb-8">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-4 text-[#1DB954]">Untuk Orang Tersayang</h2>
+                    <div class="w-24 h-1 bg-gradient-to-r from-[#1DB954] to-green-400 mx-auto rounded-full shadow-lg"></div>
+                  </div>
+
+                  <div class="space-y-6 text-lg leading-relaxed">
+                    <p>Selamat ulang tahun untuk orangg yang kuc cintaaa <b>Anandhita Ailsa Rafidah.</b></p>
+                    <p>Di hari istimewa ini.Aku ingin mengucapkan <b>Happy Birth Day</b>.Barakallah Fii umrik Putrii kecilku</p>
+                    <p>Tak kerasa yaa sekarang kamu umur nya udah samaa seperti aku yaitu <b>15 Tahun</b> Semoga di ulang tahunmu yang saat ini,Kamu bisa menjadi pribadi yang lebih baik lagi...</p>
+                    <p>Pikirannya jadi lebih dewasa,Panjang umur dan sehat selalu <b>Wish You All the Best</b> Dan semoga di tahun tahun berikutnya aku masih bisa ngasih ucapan seperti ini,entah gimanapun caranya ,semoga aku bisa dan masih mampu mengirimkan ucapan singkat dan simpel seperti ini,Semoga kamu tidak bosan ya.</p>
+
+                    <p>Terimakasih Dan maaf ku ucapkan sebesar besarnya untukmu bila mana dalam menemani kamu kurang dan lebih 2 tahun ini,aku banyak salah ke kamu banyak kelakuan yang kamu tidak suka,terimakasih juga sudah mengizinkan aku untuk menemani kamu sampai saat ini kamu berada di umur yang ke 15 tahun.Happy Birth Day</p>
+
+                    <p class="text-center text-2xl text-[#1DB954] font-semibold flex items-center justify-center gap-2">
+                      Happy Birthday, Sayang! 
+                      <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                      </svg>
+                    </p>
+
+                    <p class="text-right text-[#B3B3B3] italic">Dengan cinta,<br>Nabil Vennu Pangestu</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+
+    <!-- Popup Pertama -->
+    <div id="waitPopup" class="fixed inset-0 bg-black bg-opacity-70 flex items-center justify-center z-50">
+      <div class="bg-[#121212] text-white p-6 rounded-2xl max-w-md w-full shadow-xl relative text-center">
+        <h2 class="text-xl font-bold mb-4">🎶 TUNGGU SAMPAI LAGU HABIS!</h2>
+        <button onclick="startMusic()" class="px-4 py-2 bg-green-500 hover:bg-green-600 rounded-lg">
+          Mulai
+        </button>
+      </div>
+    </div>
+
+    <!-- Popup Kedua -->
+    <div id="introPopup" class="fixed inset-0 bg-black bg-opacity-70 flex items-center justify-center z-50 hidden">
+      <div class="bg-[#121212] text-white p-6 rounded-2xl max-w-md w-full shadow-xl relative">
+        <!-- Tombol Close -->
+        <button onclick="closeIntro()" class="absolute top-3 right-3 text-gray-400 hover:text-white">✖</button>
+
+        <!-- Judul -->
+        <h2 class="text-xl font-bold mb-4">👋 Selamat Datang Ailsa!</h2>
+
+        <!-- Isi Step -->
+        <ol class="list-decimal list-inside space-y-2 text-sm text-gray-300">
+          <li>Klik bagian Lagu Spesial</li>
+          <li>Pilih Musik yang ingin di play.</li>
+          <li>Setelah music berjalan Pilih <span class="text-green-400">Back</span> untuk kembali ke menu.</li>
+          <li>Buka <span class="text-green-400">Surat Digital</span> Dan buka halaman yang lain.</li>
+        </ol>
+
+        <!-- Tombol Mengerti -->
+        <div class="mt-6 text-center">
+          <button onclick="closeIntro()" class="px-4 py-2 bg-green-500 hover:bg-green-600 rounded-lg">
+            Saya Mengerti
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Audio 24 detik -->
+    <audio id="introMusic">
+      <source src="sound/mucik.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script>
+      function startMusic() {
+        // sembunyikan popup pertama
+        document.getElementById("waitPopup").style.display = "none";
+
+        // play musik intro
+        const audio = document.getElementById("introMusic");
+        audio.play();
+
+        // setelah musik selesai → munculin popup kedua
+        audio.onended = () => {
+          document.getElementById("introPopup").classList.remove("hidden");
+        };
+      }
+
+      function closeIntro() {
+        // efek confetti love 💚
+        for (let i = 0; i < 5; i++) {
+          setTimeout(() => {
+            confetti({
+              particleCount: 100,
+              spread: 70,
+              origin: { y: 0.6 },
+              colors: ['#1DB954', '#00ff99', '#66ffcc'],
+              shapes: ['circle']
+            });
+          }, i * 200);
+        }
+
+        // ilangin popup kedua
+        setTimeout(() => {
+          document.getElementById("introPopup").style.display = "none";
+        }, 1200);
+      }
+    </script>
+
+    
+            <script>
+            function changeVideo(videoSrc) {
+                let mainVideo = document.getElementById("mainVideo");
+                mainVideo.src = videoSrc;
+                mainVideo.load();   // penting biar browser reload video baru
+                mainVideo.play();
+            }
+            </script>
+    <script>
+        // Create particles
+        function createParticles() {
+            const container = document.getElementById('particles-container');
+            for (let i = 0; i < 80; i++) {
+                const particle = document.createElement('div');
+                particle.className = 'particle';
+                particle.style.left = Math.random() * 100 + '%';
+                particle.style.top = Math.random() * 100 + '%';
+                const size = Math.random() * 6 + 2;
+                particle.style.width = size + 'px';
+                particle.style.height = size + 'px';
+                particle.style.animationDelay = Math.random() * 8 + 's';
+                particle.style.animationDuration = (Math.random() * 4 + 6) + 's';
+                container.appendChild(particle);
+            }
+        }
+
+        // Create floating music notes
+        function createMusicNotes() {
+            setInterval(() => {
+                if (Math.random() < 0.1) {
+                    const note = document.createElement('div');
+                    note.innerHTML = '♪';
+                    note.style.position = 'fixed';
+                    note.style.left = Math.random() * window.innerWidth + 'px';
+                    note.style.top = window.innerHeight + 'px';
+                    note.style.color = '#1DB954';
+                    note.style.fontSize = '20px';
+                    note.style.pointerEvents = 'none';
+                    note.style.zIndex = '1000';
+                    note.style.opacity = '0.6';
+                    note.style.animation = 'musicFloat 6s ease-out forwards';
+                    document.body.appendChild(note);
+
+                    setTimeout(() => note.remove(), 6000);
+                }
+            }, 2000);
+        }
+
+        
+        // Add music float animation
+        const musicFloatStyle = document.createElement('style');
+        musicFloatStyle.textContent = `
+            @keyframes musicFloat {
+                0% { transform: translateY(0) rotate(0deg); opacity: 0.6; }
+                50% { transform: translateY(-300px) rotate(180deg); opacity: 1; }
+                100% { transform: translateY(-600px) rotate(360deg); opacity: 0; }
+            }
+        `;
+        document.head.appendChild(musicFloatStyle);
+
+        // Show page function
+        function showPage(pageId) {
+            document.querySelectorAll('.page-content').forEach(page => {
+                page.classList.remove('active');
+            });
+            document.getElementById(pageId + '-page').classList.add('active');
+        }
+
+        // Love animation
+        function createLoveAnimation(x, y) {
+            const love = document.createElement('div');
+            love.className = 'love-animation';
+            love.innerHTML = '<svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>';
+            love.style.left = x + 'px';
+            love.style.top = y + 'px';
+            document.body.appendChild(love);
+
+            setTimeout(() => {
+                love.remove();
+            }, 4000);
+        }
+
+        // ===== BAGIAN UNTUK MENGGANTI MUSIK DENGAN FILE MP3 ASLI =====
+        // Ganti URL di bawah ini dengan link MP3 yang kamu mau
+
+        const musicLibrary = {
+            'Aku Milikmu': 'https://audio.jukehost.co.uk/6bzYjO8mWiKhSDLHeIy2mEs3i012151n', // GANTI URL MUSIK DI SINI
+            'Monokrom': 'https://audio.jukehost.co.uk/9o9l7ygzFc7LNo4k3wvDoKxHLeXx1ytO', // GANTI URL MUSIK DI SINI
+            '18': 'https://audio.jukehost.co.uk/VSl4yqN7nw5O9vF9aEozFISxDshrQpr9', // GANTI URL MUSIK DI SINI
+            'Sempurna': 'https://audio.jukehost.co.uk/6A7UItxg6T434mJsAlKp8fMjM8uviwbX' // GANTI URL MUSIK DI SINI
+        };
+
+        // CARA MENGGANTI MUSIK:
+        // 1. Ganti URL di atas dengan link MP3 asli
+        // 2. Contoh format:
+        //    'Perfect': './perfect.mp3' (file lokal)
+        //    'Perfect': 'https://example.com/perfect.mp3' (link online)
+        //    'Perfect': 'https://drive.google.com/uc?id=FILE_ID' (Google Drive)
+
+        let currentAudio = null;
+
+        function createAudioPlayer(songTitle) {
+            if (currentAudio) {
+                currentAudio.pause();
+                currentAudio = null;
+            }
+
+            const audioUrl = musicLibrary[songTitle];
+            if (audioUrl) {
+                currentAudio = new Audio(audioUrl);
+                currentAudio.volume = 0.7;
+                currentAudio.crossOrigin = "anonymous";
+
+                // Handle audio errors
+                currentAudio.onerror = function() {
+                    console.log('Audio failed to load, using fallback');
+                    // Fallback to simple beep if MP3 fails
+                    playFallbackBeep();
+                };
+
+                return currentAudio;
+            }
+            return null;
+        }
+
+        function playFallbackBeep() {
+            // Simple fallback beep if MP3 doesn't work
+            try {
+                const audioContext = new (window.AudioContext || window.webkitAudioContext)();
+                const oscillator = audioContext.createOscillator();
+                const gainNode = audioContext.createGain();
+
+                oscillator.connect(gainNode);
+                gainNode.connect(audioContext.destination);
+
+                oscillator.frequency.setValueAtTime(440, audioContext.currentTime);
+                oscillator.type = 'sine';
+
+                gainNode.gain.setValueAtTime(0, audioContext.currentTime);
+                gainNode.gain.linearRampToValueAtTime(0.3, audioContext.currentTime + 0.1);
+                gainNode.gain.exponentialRampToValueAtTime(0.01, audioContext.currentTime + 1);
+
+                oscillator.start(audioContext.currentTime);
+                oscillator.stop(audioContext.currentTime + 1);
+            } catch (e) {
+                console.log('Audio not supported');
+            }
+        }
+
+        // Audio player functions
+        function togglePlay(button, duration = 225) {
+            const isPlaying = button.dataset.playing === 'true';
+            const playIcon = button.querySelector('svg');
+            const songTitle = button.parentElement.querySelector('h3').textContent;
+            const progressBar = button.parentElement.querySelector('.progress-fill');
+
+            if (isPlaying) {
+                // PAUSE
+                playIcon.innerHTML = '<path d="M8 5v14l11-7z"/>';
+                button.dataset.playing = 'false';
+
+                // Stop current audio
+                if (currentAudio) {
+                    currentAudio.pause();
+                }
+
+                // Clear progress interval
+                if (button.interval) {
+                    clearInterval(button.interval);
+                }
+            } else {
+                // PLAY
+                playIcon.innerHTML = '<path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/>';
+                button.dataset.playing = 'true';
+
+                // Create and play audio
+                const audio = createAudioPlayer(songTitle);
+
+                if (audio) {
+                    // Play real MP3 audio
+                    audio.play().then(() => {
+                        console.log('Playing:', songTitle);
+
+                        // Update progress bar based on actual audio time
+                        button.interval = setInterval(() => {
+                            if (audio && !audio.paused && audio.duration) {
+                                const progress = (audio.currentTime / audio.duration) * 100;
+                                progressBar.style.width = progress + '%';
+
+                                // Check if song ended
+                                if (audio.ended || progress >= 100) {
+                                    playIcon.innerHTML = '<path d="M8 5v14l11-7z"/>';
+                                    button.dataset.playing = 'false';
+                                    progressBar.style.width = '0%';
+                                    clearInterval(button.interval);
+                                }
+                            } else if (button.dataset.playing === 'false') {
+                                clearInterval(button.interval);
+                            }
+                        }, 100);
+
+                    }).catch(error => {
+                        console.log('Audio play failed:', error);
+                        // Fallback to visual progress only
+                        simulateProgress(button, duration, progressBar);
+                    });
+                } else {
+                    // Fallback to visual progress
+                    simulateProgress(button, duration, progressBar);
+                }
+            }
+        }
+
+        function simulateProgress(button, duration, progressBar) {
+            let progress = 0;
+            const increment = 100 / duration;
+
+            button.interval = setInterval(() => {
+                progress += increment;
+                progressBar.style.width = progress + '%';
+                if (progress >= 100 || button.dataset.playing === 'false') {
+                    clearInterval(button.interval);
+                    if (progress >= 100) {
+                        const playIcon = button.querySelector('svg');
+                        playIcon.innerHTML = '<path d="M8 5v14l11-7z"/>';
+                        button.dataset.playing = 'false';
+                        progressBar.style.width = '0%';
+                    }
+                }
+            }, 1000);
+        }
+
+        function toggleHeart(button) {
+            const isLiked = button.dataset.liked === 'true';
+            if (isLiked) {
+                button.classList.remove('text-[#1DB954]');
+                button.classList.add('text-[#B3B3B3]');
+                button.dataset.liked = 'false';
+            } else {
+                button.classList.remove('text-[#B3B3B3]');
+                button.classList.add('text-[#1DB954]');
+                button.dataset.liked = 'true';
+            }
+        }
+
+        function seekAudio(event, progressBar) {
+            const rect = progressBar.getBoundingClientRect();
+            const percent = (event.clientX - rect.left) / rect.width * 100;
+            progressBar.querySelector('.progress-fill').style.width = percent + '%';
+        }
+
+        // Random love animations
+        setInterval(() => {
+            if (Math.random() < 0.3) {
+                createLoveAnimation(
+                    Math.random() * window.innerWidth,
+                    window.innerHeight - 50
+                );
+            }
+        }, 2000);
+
+        // Click love animation
+        document.addEventListener('click', (e) => {
+            if (Math.random() < 0.4) {
+                createLoveAnimation(e.clientX, e.clientY);
+            }
+        });
+
+        // Fade in animations
+        function animateOnScroll() {
+            const elements = document.querySelectorAll('.fade-in');
+            elements.forEach(element => {
+                const elementTop = element.getBoundingClientRect().top;
+                const elementVisible = 150;
+
+                if (elementTop < window.innerHeight - elementVisible) {
+                    element.style.animationDelay = '0s';
+                }
+            });
+        }
+
+        // Initialize
+        document.addEventListener('DOMContentLoaded', () => {
+            createParticles();
+            createMusicNotes();
+            animateOnScroll();
+        });
+
+        window.addEventListener('scroll', animateOnScroll);
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9737a2f635cf83e8',t:'MTc1NTkyMDkzMC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
+
+
+  <script type="module" src="script.js"></script>
+
+</body>
+
+</html>
